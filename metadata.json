@@ -1,0 +1,8 @@
+{
+  "name": "Copy   2  of EX LEGE AI 6",
+  "description": "copia 1 EX LEGE 6 Se hicieron cambios en paralelización de tareas Streaming de respuesta en el chat Refactorización de contextos Y selección numeración de error en página\n",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}

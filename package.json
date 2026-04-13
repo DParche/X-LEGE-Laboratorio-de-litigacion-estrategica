@@ -1,0 +1,29 @@
+
+{
+  "name": "analisis-estrategico-casos",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Herramienta de IA para litigación estratégica (Legislación Colombiana)",
+  "main": "index.tsx",
+  "scripts": {
+    "dev": "echo 'Este proyecto se ejecuta directamente en un entorno que soporta módulos ES y import maps.'"
+  },
+  "dependencies": {
+    "@google/genai": "^1.11.0",
+    "docx": "^8.5.0",
+    "file-saver": "^2.0.5",
+    "js-base64": "^3.7.7",
+    "jspdf": "^2.5.1",
+    "mammoth": "^1.7.2",
+    "pdfjs-dist": "^4.4.168",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.5"
+  }
+}

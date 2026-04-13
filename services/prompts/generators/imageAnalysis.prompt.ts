@@ -1,0 +1,1 @@
+export const getImageAnalysisPrompt = (): string => "Analiza esta imagen en detalle. Describe objetivamente todos los elementos visibles: personas, objetos, el entorno y cualquier texto legible (impreso o manuscrito). Si hay texto, transcríbelo textualmente. El propósito es generar un informe de evidencia visual para un caso legal.";
